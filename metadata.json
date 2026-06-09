@@ -1,0 +1,6 @@
+{
+  "name": "H remover",
+  "description": "Upload a portrait and remove the background to isolate the head and subject.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
